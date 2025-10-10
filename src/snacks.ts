@@ -24,6 +24,3 @@ export function printSnacks(): void {
         console.log(`${index + 1}. ${snack}`);
     });
 }
-
-// Call the function to actually print out the snacks
-printSnacks();
