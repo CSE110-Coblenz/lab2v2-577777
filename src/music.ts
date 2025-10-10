@@ -22,7 +22,6 @@ export function printMusic(): void {
   });
 }
 
-// 调用函数，确保实际打印输出。
-printMusic();
+
 
 

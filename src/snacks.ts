@@ -21,4 +21,3 @@ export function printSnacks(): void {
 }
 
 // Call the function to actually print out the snacks
-printSnacks();
