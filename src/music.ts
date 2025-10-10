@@ -7,6 +7,7 @@ const music: string[] = [
   "Hotel California - Eagles",
   "Billie Jean - Michael Jackson",
   "Hey Jude - The Beatles",
+  "New music 1"
 ];
 
 // 导出一个函数：将音乐列表打印到控制台。
