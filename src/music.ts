@@ -1,4 +1,6 @@
+import { printAnimation } from './animation';
 // 定义音乐列表（字符串数组）。如需扩展为对象结构可后续调整。
+
 const music: string[] = [
   "Bohemian Rhapsody - Queen",
   "Imagine - John Lennon",
@@ -13,7 +15,7 @@ export function printMusic(): void {
     console.log("No music items to display.");
     return;
   }
-
+  printAnimation("music");
   console.log("Music:");
   music.forEach((item, index) => {
     console.log(`${index + 1}. ${item}`);
