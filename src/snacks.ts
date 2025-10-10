@@ -15,7 +15,10 @@ const snacks: string[] = [
     "Fruit Gummies",
     "steven pie",
     "steven pie 2",
-    "steven pie 3"
+    "steven pie 3",
+    "French Chips",
+    "burger",
+    "pie"
 ];
 
 // Define and export a function that prints the snacks to the console
