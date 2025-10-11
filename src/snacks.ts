@@ -3,21 +3,7 @@ import { printAnimation } from './animation';
 
 // Define a list of snack names
 export const snacks: string[] = [
-    "Chocolate Chip Cookies",
-    "Potato Chips",
-    "Granola Bars",
-    "Trail Mix",
-    "Pretzels",
-    "Apple Slices",
-    "Yogurt",
-    "Crackers",
-    "Nuts",
-    "Fruit Gummies",
-    "steven pie",
-    "steven pie 2",
-    "steven pie 3",
-    "French Chips",
-    "chips",
+   
     "burger",
     "pie"
 ];
