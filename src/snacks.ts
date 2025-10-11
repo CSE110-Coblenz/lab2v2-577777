@@ -5,7 +5,8 @@ import { printAnimation } from './animation';
 export const snacks: string[] = [
    
     "burger",
-    "pie"
+    "pie",
+    "ice cream"
 ];
 
 // Define and export a function that prints the snacks to the console
